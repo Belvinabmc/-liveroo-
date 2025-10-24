@@ -16,7 +16,7 @@ Ce projet est utilisé dans le cadre d’un atelier de collaboration pour mettre
 
 ## Organisation
 - *Kanban board* : [Lien vers le board GitHub]  
-- *Règles d’équipe* : voir fichier TEAMS_RULES.md 
+- *Règles d’équipe* : voir fichier [TEAMS_RULES.md]  
 - *User stories* : disponibles dans les Issues du projet (colonne To do)  
 
 ## Fonctionnalités à développer (issues)
